@@ -7,10 +7,10 @@
   "description": "Electron + NextJS project",
   "type": "module",
   "scripts": {
-    "dev": "concurrently -n \"NEXT,ELECTRON\" -c \"yellow,blue\" --kill-others \"next dev\" \"electron .\"",
-    "build": "next build && electron-builder",
+    "dev": "node init && concurrently -n \"NEXT,ELECTRON\" -c \"yellow,blue\" --kill-others \"next dev\" \"electron .\"",
+    "build": "node init && next build && electron-builder",
     "s-build": "next build",
-    "start": "next start",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "build": {
